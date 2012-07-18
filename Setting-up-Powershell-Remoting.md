@@ -1,3 +1,6 @@
+Original source:
+http://www.powershellcommunity.org/Forums/tabid/54/aft/3916/Default.aspx
+
 ## On the Remote Server:
 * Download [SelfSSL](http://www.microsoft.com/downloads/...laylang=en)
 * Generate Certificate:
