@@ -6,7 +6,7 @@ The following piece of code will do just that:
    $target = $env:PSModulePath.Split(';')[0]
    Set-Location $target
    git clone https://github.com/thomasvm/unfold.git
-```        
+```
 
 Once that's done, you can start using Unfold. 
 
@@ -17,7 +17,6 @@ Just like Capistrano, configuring an Unfold deployment starts with adding a depl
         Import-Module unfold
         Install-Unfold
 ```
-
 This will add the following files to a folder called `deployment`
 * `unfold.ps1`: a launcher script
 * `deploy.ps1`: the place to configure your project and define custom tasks
