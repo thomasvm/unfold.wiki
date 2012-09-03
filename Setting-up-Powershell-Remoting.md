@@ -2,7 +2,7 @@ Original source:
 http://www.powershellcommunity.org/Forums/tabid/54/aft/3916/Default.aspx
 
 ## On the Remote Server:
-* Download [SelfSSL](http://www.microsoft.com/downloads/...laylang=en)
+* Download [SelfSSL](http://www.microsoft.com/en-us/download/details.aspx?id=17275)
 * Generate Certificate:
 
       C:\Program Files (x86)\IIS Resources\SelfSSL>selfssl.exe /N:CN=10.20.66.10 /V:3600 /T /Q
