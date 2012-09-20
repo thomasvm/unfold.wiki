@@ -24,9 +24,12 @@ http://www.powershellcommunity.org/Forums/tabid/54/aft/3916/Default.aspx
 
     C:\>winrm set winrm/config/client @{TrustedHosts="*"}
 
+* Check whether the firewall rule "Windows Remote Management" is enabled
+
 ## On the machine issuing the deployment
 Establish a persistant session to the remote server:
 
 ```posh
-$s = New-PSSession 10.20.66.10 -Credentials RADMIN -UseSSL
+$s = New-PSSession 10.20.66.10 -Credential RADMIN -UseSSL
 ```
+
