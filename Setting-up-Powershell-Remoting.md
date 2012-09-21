@@ -24,7 +24,7 @@ http://www.powershellcommunity.org/Forums/tabid/54/aft/3916/Default.aspx
 
     C:\>winrm set winrm/config/client @{TrustedHosts="*"}
 
-* Check whether the firewall rule "Windows Remote Management" is enabled
+* Make sure there is a firewall exception for the port on which you configured WinRM. The default is 5986 
 
 ## On the machine issuing the deployment
 Establish a persistant session to the remote server:
@@ -32,4 +32,3 @@ Establish a persistant session to the remote server:
 ```posh
 $s = New-PSSession 10.20.66.10 -Credential RADMIN -UseSSL
 ```
-
