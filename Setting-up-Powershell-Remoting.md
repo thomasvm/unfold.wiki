@@ -26,6 +26,11 @@ http://www.powershellcommunity.org/Forums/tabid/54/aft/3916/Default.aspx
 
 * Make sure there is a firewall exception for the port on which you configured WinRM. The default is 5986 
 
+* Allow scripts to run in Powershell, run the following command
+```posh
+Set-ExecutionPolicy RemoteSigned
+```
+
 ## On the machine issuing the deployment
 Establish a persistant session to the remote server:
 
