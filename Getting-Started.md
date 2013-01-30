@@ -1,9 +1,22 @@
 ## Installation
 There are two ways of installing Unfold
 
-1. The recommended way is to [install Unfold in your user profile](/thomasvm/unfold/wiki/Install-in-your-powershell-profile)
-2. Alternatively you can also install Unfold locally inside the project you want to deploy, to do so in the 
-   Visual Studio Package Manager Console simply type 
+### 1. In user profile
+The recommended way is to [install Unfold in your user profile](/thomasvm/unfold/wiki/Install-in-your-powershell-profile). Once this is done, you can add the scripts needed for deployment by executing the following PowerShell command:
+
+```posh
+Install-Unfold
+```
+
+This will add a folder called `deployment` containing two files: 
+
+1. `deploy.ps1`: the file that holds your deployment steps and configuration
+2. `unfold.ps1`: a launcher script that will load the unfold module from your profile and executed the deployment script
+
+### 2. Locally inside your project 
+
+Alternatively you can also install Unfold locally inside the project you want to deploy. To do so: open the 
+Visual Studio Package Manager Console and type 
 
 ```posh
 Install-Package unfold
@@ -14,6 +27,8 @@ Install-Package unfold
    * a local copy of the unfold powershell library
    * an `unfold.ps1` launcher script that can be used to launch deployment commands
    * the most important file: `deploy.ps1`, containing configuration settings and deployment tasks for your project
+
+***
 
 ## Quickstart
 Now that unfold is in your project:
@@ -28,6 +43,8 @@ Now that unfold is in your project:
 
 4. check the output and adjust the configuration as needed
 5. customize your deployment by writing custom tasks to the `deploy.ps1` file
+
+***
 
 ## Usage
 Executing Unfold happens through the `unfold.ps1` script. The following options are available
