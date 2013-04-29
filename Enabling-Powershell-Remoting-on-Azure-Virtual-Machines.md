@@ -14,11 +14,10 @@ Now, all that's left to do is adding the machine to your deployment configuratio
 
     Set-Environment azure {
         Set-Config machine "yourapp.cloudapp.net"
-        Set-Config port     5986
+        Set-Config port     54355 
         Set-Config basePath "c:\deployments\yourapp"
     }
 
 Once that's done you can now deploy to Azure using the following Powershell command
 
     .\unfold.ps1 deploy -to azure
-
